@@ -4,7 +4,7 @@ The computervision
 
 # Virtual environments
 The virtual environments are located in the location `venv`
-```
+```bash
 |
 |-- bin
 |-- "
@@ -14,13 +14,13 @@ The virtual environments are located in the location `venv`
 ```
 
 Creating a virtual environment: 
-```python
-$ 
+```bash
+$ python -m venv /venv/envCompVision
 ```
 
 Activating the environment:
 ```python
-source /env/envHome/bin/activate
+$ source /venv/envCompVision/bin/activate
 ```
 
 
