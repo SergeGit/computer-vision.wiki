@@ -21,6 +21,7 @@ $ python -m venv /venv/envCompVision
 Activating the environment:
 ```python
 $ source /venv/envCompVision/bin/activate
+(envCompVision) root@vscode:/workspace# 
 ```
 
 
